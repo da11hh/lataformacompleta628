@@ -1,0 +1,42 @@
+{
+  "isRunning": true,
+  "startedAt": "2025-12-06T23:24:02.021Z",
+  "lastExecutions": {
+    "dev-daviemericko_gmail_com-dev-daviemericko_gmail_com": {
+      "clientId": "dev-daviemericko_gmail_com",
+      "tenantId": "dev-daviemericko_gmail_com",
+      "lastRun": "2025-12-04T02:35:35.251Z",
+      "lastSuccess": "2025-12-04T02:35:35.251Z",
+      "lastError": null,
+      "consecutiveErrors": 0,
+      "totalExecutions": 78,
+      "totalNewClientsDetected": 0,
+      "totalEventsCreated": 0,
+      "status": "stopped"
+    },
+    "system-system": {
+      "clientId": "system",
+      "tenantId": "system",
+      "lastRun": "2025-12-06T22:00:39.398Z",
+      "lastSuccess": "2025-12-06T22:00:39.398Z",
+      "lastError": null,
+      "consecutiveErrors": 0,
+      "totalExecutions": 212,
+      "totalNewClientsDetected": 0,
+      "totalEventsCreated": 0,
+      "status": "running"
+    }
+  },
+  "globalStats": {
+    "totalExecutions": 290,
+    "totalNewClientsDetected": 0,
+    "totalEventsCreated": 0,
+    "totalErrors": 0,
+    "uptime": 0
+  },
+  "settings": {
+    "detectionIntervalMinutes": 2,
+    "processingEnabled": true,
+    "maxRetries": 3
+  }
+}
